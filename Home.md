@@ -13,6 +13,11 @@ Welcome to the slitaz-receipts wiki!
     $ tazpkg get-install mercurial
     ```
 
+    If you have to upgrade the packages try:
+    ```bash
+    $ tazpkg up --install
+    ```
+
 4. Install the Cooker
     ```bash
     $ cook setup --wok
