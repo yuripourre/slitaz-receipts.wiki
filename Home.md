@@ -17,11 +17,17 @@ Welcome to the slitaz-receipts wiki!
     ```bash
     $ cook setup --wok
     ```
-5. Try to Cook the _m4_ package
+5. Clone the wok repository in slitaz(user) directory
+    ```bash
+    $ cd /home/slitaz
+    $ hg clone http://hg.slitaz.org/wok
+    ```
+
+6. Try to Cook the _m4_ package
     ```bash
     $ cook m4
     ```
 
-6. If everything goes right, your environment is ready to cook some packages.
+If everything goes right, your environment is ready to cook some packages.
 
 More details in [Slitaz Guide](http://doc.slitaz.org/en:guides:start).
