@@ -35,4 +35,6 @@ Welcome to the slitaz-receipts wiki!
 
 If everything goes right, your environment is ready to cook some packages.
 
+Optional: You can clone this git repository. ([hints](https://github.com/yuripourre/slitaz-receipts/wiki/Cloning-the-git-repository))
+
 More details in [Slitaz Guide](http://doc.slitaz.org/en:guides:start).
