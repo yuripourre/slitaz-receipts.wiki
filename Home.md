@@ -35,6 +35,41 @@ Welcome to the slitaz-receipts wiki!
 
 If everything goes right, your environment is ready to cook some packages.
 
-Optional: You can clone this git repository. ([hints](https://github.com/yuripourre/slitaz-receipts/wiki/Cloning-the-git-repository))
+Optional: You can clone this git repository in Slitaz. ([hints](https://github.com/yuripourre/slitaz-receipts/wiki/Cloning-the-git-repository))
+
+-----------------------------------------------------
+#### Slitaz x64
+
+If you have problems to use it with VirtualBox getting a AMD-V Error:
+```
+AMD-V is being used by another hypervisor. (VERR_SVM_IN_USE).
+VirtualBox can't enable the AMD-V extension. Please disable the KVM kernel extension, recompile your kernel and reboot (VERR_SVM_IN_USE).
+```
+Follow: [http://www.dedoimedo.com/computers/kvm-virtualbox.html](http://www.dedoimedo.com/computers/kvm-virtualbox.html).
+
+##### For AMD Processors
+Unloading the kernel modules:
+```bash
+$ /sbin/rmmod kvm_amd
+$ /sbin/rmmod kvm 
+```
+Reloading modules:
+```bash
+$ /sbin/insmod /lib/modules/`uname -r`/kernel/arch/x86/kvm/kvm.ko
+$ /sbin/insmod /lib/modules/`uname -r`/kernel/arch/x86/kvm/kvm-amd.ko
+```
+
+
+##### For Intel Processors
+Unloading the kernel modules:
+```bash
+$ /sbin/rmmod kvm_intel
+$ /sbin/rmmod kvm 
+```
+Reloading modules:
+```
+$ /sbin/insmod /lib/modules/`uname -r`/kernel/arch/x86/kvm/kvm.ko
+$ /sbin/insmod /lib/modules/`uname -r`/kernel/arch/x86/kvm/kvm-intel.ko
+```
 
 More details in [Slitaz Guide](http://doc.slitaz.org/en:guides:start).
