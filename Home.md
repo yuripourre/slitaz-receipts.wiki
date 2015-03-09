@@ -45,6 +45,16 @@ If you have problems to use it with VirtualBox getting a AMD-V Error:
 AMD-V is being used by another hypervisor. (VERR_SVM_IN_USE).
 VirtualBox can't enable the AMD-V extension. Please disable the KVM kernel extension, recompile your kernel and reboot (VERR_SVM_IN_USE).
 ```
+
+Based on [http://askubuntu.com/a/407777](http://askubuntu.com/a/407777)
+```
+sudo killall VBoxSVC
+export VBOX_HWVIRTEX_IGNORE_SVM_IN_USE=true
+VirtualBox
+```
+
+or
+
 Follow: [http://www.dedoimedo.com/computers/kvm-virtualbox.html](http://www.dedoimedo.com/computers/kvm-virtualbox.html).
 
 ##### For AMD Processors
