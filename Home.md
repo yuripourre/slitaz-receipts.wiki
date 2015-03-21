@@ -13,7 +13,7 @@ Welcome to the slitaz-receipts wiki!
     $ tazpkg get-install mercurial
     ```
 
-    If you have to upgrade the packages try:
+    If you have to upgrade all the packages try:
     ```bash
     $ tazpkg up --install
     ```
